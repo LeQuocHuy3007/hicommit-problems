@@ -9,6 +9,7 @@ int main() {
   }
   else {
     tiendien += k*1678;
-       }
+  }
+  printf("%d", tiendien);
   return 0;
 }
