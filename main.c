@@ -7,8 +7,12 @@ int main()
   scanf("%d", &k);
   
   if (k <= 50) {
+    tiendien = k*1678;
     printf("%lld", tiendien);
   }
-
+  else if(k<=100){
+    tiendien = 50*1678 + (k-50)*1734;
+    printf("%lld", tiendien);
+  }
   return 0;
 }
