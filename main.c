@@ -10,6 +10,6 @@ int main() {
   if(BMI<=25){
     printf("NORMAL");
   }
-  
+  printf("%f",BMI);
   return 0;
 }
