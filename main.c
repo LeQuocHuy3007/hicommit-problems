@@ -10,6 +10,38 @@ int main() {
   else {
     tiendien += k*1678;
   }
+   if (k>=50) {
+    tiendien += 50*1734;
+    k-=50;
+  }
+  else {
+    tiendien += k*1734;
+  }
+   if (k>=100) {
+    tiendien += 50*2014;
+    k-=100;
+  }
+  else {
+    tiendien += k*2014;
+  }
+  if (k>=100) {
+    tiendien += 100*2536;
+    k-=100;
+  }
+  else {
+    tiendien += k*2536;
+  }
+   if (k>=100) {
+    tiendien += 100*2834;
+    k-=100;
+  }
+  else {
+    tiendien += k*2834;
+  }
+   if (k>0) {
+    tiendien += k*4000;
+  }
+ 
   printf("%d", tiendien);
   return 0;
 }
