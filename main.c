@@ -47,7 +47,7 @@ int main()
      k=0;
   }
    if (k>0) {
-    tiendien += k*4000;
+    tiendien += k*2927;
   }
  
   printf("%d", tiendien);
