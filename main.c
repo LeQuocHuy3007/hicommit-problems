@@ -14,5 +14,9 @@ int main()
     tiendien = 50*1678 + (k-50)*1734;
     printf("%lld", tiendien);
   }
+  else if(k<=200){
+    tiendien = 50*1678 + 50*1734 + (k-100)*2014;
+    printf("%lld", tiendien);
+  }
   return 0;
 }
