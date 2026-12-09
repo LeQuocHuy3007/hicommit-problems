@@ -1,9 +1,9 @@
 #include <stdio.h>
 
 int main() {
-  fload w, h, BMI;
+  float w, h, BMI;
   scanf("%d, %d", &w, &h);
-  BMI =  w/(h/100)^2
+  BMI =  w/((h/100)*(h/100))
   if(BMI<18.5){
     printf(UNDERWEIGHT);
   }
