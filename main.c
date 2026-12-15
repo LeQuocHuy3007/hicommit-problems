@@ -5,12 +5,10 @@ int main() {
   int abs;
   scanf("%f %f %d", &gpa, &min, &abs);
   if (abs>3) {
-    printf("FAIL_ATTENDANCE");
-    break;
+    printf("FAIL_ATTENDANCE"); break;
   }
   else if (min<4.0) {
-    printf("FAIL_SUBJECT");
-    break;
+    printf("FAIL_SUBJECT"); break;
   }
   if (gpa>=8.0 && min>=7.0) {
     printf("EXCELLENT");
