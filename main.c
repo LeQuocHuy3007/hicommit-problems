@@ -3,7 +3,7 @@
 int main() {
   int i, s, n;
   scanf("%d", &n);
-  while () {
+  while (i<=n) {
     s = s+i;
     i=i+1;
   }
