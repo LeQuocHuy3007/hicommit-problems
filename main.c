@@ -7,7 +7,7 @@ int main() {
     printf("NO");
     return 0;
   }
-  for (inr i = 2; i < n; i++){
+  for (int i = 2; i < n; i++){
     if (n % i == 0){
       printf("NO");
       return 0;
