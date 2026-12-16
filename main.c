@@ -9,6 +9,6 @@ int main() {
     n = n/10;
   }
   while(n>0);
-  printf("%d", t);
+  printf("%d", s);
   return 0;
 }
